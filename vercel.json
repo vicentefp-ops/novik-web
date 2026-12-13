@@ -144,6 +144,14 @@
     {
       "source": "/clinical-topics",
       "destination": "/clinical-topics/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about/index.html"
+    },
+    {
+      "source": "/es/sobre-novik",
+      "destination": "/es/sobre-novik/index.html"
     }
   ],
   "headers": [

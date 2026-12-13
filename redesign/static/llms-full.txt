@@ -1,0 +1,22 @@
+# Novik AI
+
+Novik AI is an independent clinical decision support tool for dental professionals. It is not a dental practice, a patient-facing diagnostic service or a substitute for professional judgement. This optional text index lists public pages only. It does not grant application access or guarantee crawling, indexing or citation.
+
+## Product information
+
+- [Novik AI in English](https://novik.ai/)
+- [Novik AI en español](https://novik.ai/es)
+- [Frequently asked questions](https://novik.ai/faqs)
+- [Preguntas frecuentes](https://novik.ai/es/faqs)
+
+## Public clinical library
+
+- [Clinical topics](https://novik.ai/clinical-topics)
+- [Temas clínicos](https://novik.ai/es/clinical-topics)
+
+## Scope and contact
+
+- [Legal notice](https://novik.ai/legal-notice)
+- [Aviso legal](https://novik.ai/es/legal-notice)
+- [Contact](https://novik.ai/contact)
+- [Contacto](https://novik.ai/es/contact)
