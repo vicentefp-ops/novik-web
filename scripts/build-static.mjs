@@ -6,3 +6,5 @@ await cp('redesign/static','dist',{recursive:true});
 const config=JSON.parse(await readFile('vercel.json','utf8'));
 for(const {source,destination} of config.rewrites){const html=await readFile(path.join('dist',destination),'utf8');if(!html.includes('<h1')||!html.includes('hreflang="es"')||!html.includes('rel="canonical"'))throw new Error(`Invalid page: ${source}`);}
 console.log(`Built ${config.rewrites.length} complete bilingual pages.`);
+
+await import('./check-clinical-library.mjs');
