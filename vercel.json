@@ -144,6 +144,54 @@
     {
       "source": "/clinical-topics",
       "destination": "/clinical-topics/index.html"
+    },
+    {
+      "source": "/clinical-topics/doac-dental-extraction",
+      "destination": "/clinical-topics/doac-dental-extraction/index.html"
+    },
+    {
+      "source": "/es/clinical-topics/acod-extraccion-dental",
+      "destination": "/es/clinical-topics/acod-extraccion-dental/index.html"
+    },
+    {
+      "source": "/clinical-topics/warfarin-inr-dental",
+      "destination": "/clinical-topics/warfarin-inr-dental/index.html"
+    },
+    {
+      "source": "/es/clinical-topics/sintrom-inr-tratamiento-dental",
+      "destination": "/es/clinical-topics/sintrom-inr-tratamiento-dental/index.html"
+    },
+    {
+      "source": "/clinical-topics/mronj-bisphosphonates",
+      "destination": "/clinical-topics/mronj-bisphosphonates/index.html"
+    },
+    {
+      "source": "/es/clinical-topics/bifosfonatos-osteonecrosis-maxilar",
+      "destination": "/es/clinical-topics/bifosfonatos-osteonecrosis-maxilar/index.html"
+    },
+    {
+      "source": "/clinical-topics/antibiotic-prophylaxis-dentistry",
+      "destination": "/clinical-topics/antibiotic-prophylaxis-dentistry/index.html"
+    },
+    {
+      "source": "/es/clinical-topics/profilaxis-antibiotica-odontologia",
+      "destination": "/es/clinical-topics/profilaxis-antibiotica-odontologia/index.html"
+    },
+    {
+      "source": "/clinical-topics/diabetes-dental-treatment",
+      "destination": "/clinical-topics/diabetes-dental-treatment/index.html"
+    },
+    {
+      "source": "/es/clinical-topics/paciente-diabetico-odontologia",
+      "destination": "/es/clinical-topics/paciente-diabetico-odontologia/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about/index.html"
+    },
+    {
+      "source": "/es/sobre-novik",
+      "destination": "/es/sobre-novik/index.html"
     }
   ],
   "headers": [

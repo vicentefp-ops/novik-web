@@ -1,0 +1,23 @@
+# Novik AI
+
+Novik AI is an independent clinical decision support tool for dental professionals. It does not replace professional judgement or determine individual treatment. This public navigation file is informational; it does not grant access to the private application or direct any crawler to index the site.
+
+## Start here
+
+- [About Novik AI](https://novik.ai/about)
+- [Qué es Novik AI](https://novik.ai/es/sobre-novik)
+- [Clinical topics](https://novik.ai/clinical-topics)
+- [Temas clínicos](https://novik.ai/es/clinical-topics)
+
+## Clinical topics in English and Spanish
+
+- [Dental extraction in patients taking a DOAC](https://novik.ai/clinical-topics/doac-dental-extraction)
+- [Extracción dental en pacientes que toman un ACOD](https://novik.ai/es/clinical-topics/acod-extraccion-dental)
+- [Warfarin, acenocoumarol and INR in dentistry](https://novik.ai/clinical-topics/warfarin-inr-dental)
+- [Sintrom, warfarina e INR en el tratamiento dental](https://novik.ai/es/clinical-topics/sintrom-inr-tratamiento-dental)
+- [Bisphosphonates and medication-related osteonecrosis of the jaw (MRONJ)](https://novik.ai/clinical-topics/mronj-bisphosphonates)
+- [Bifosfonatos y osteonecrosis de los maxilares asociada a medicamentos](https://novik.ai/es/clinical-topics/bifosfonatos-osteonecrosis-maxilar)
+- [Antibiotic prophylaxis before dental procedures](https://novik.ai/clinical-topics/antibiotic-prophylaxis-dentistry)
+- [Profilaxis antibiótica antes de procedimientos dentales](https://novik.ai/es/clinical-topics/profilaxis-antibiotica-odontologia)
+- [Dental treatment for patients with diabetes](https://novik.ai/clinical-topics/diabetes-dental-treatment)
+- [Atención odontológica de pacientes con diabetes](https://novik.ai/es/clinical-topics/paciente-diabetico-odontologia)
